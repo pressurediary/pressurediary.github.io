@@ -69,3 +69,6 @@ html[lang="nl"] [data-lang]:not([data-lang="nl"]) { display: none !important; }
   border: 1px solid var(--border); border-radius: 999px;
   background: var(--surface); color: var(--text);
 }
+.store-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 16px 0; }
+.store-badges a { display: inline-block; line-height: 0; }
+.store-badges img { height: 48px; width: auto; }
